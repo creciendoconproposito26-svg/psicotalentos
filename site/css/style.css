@@ -1,0 +1,346 @@
+/* Getting the new tags to behave */
+article, aside, audio, canvas, command, datalist, details, embed, figcaption, figure, footer, header, hgroup, keygen, meter, nav, output, progress, section, source, video {display:block}
+mark, rp, rt, ruby, summary, time {display:inline}
+.left {float:left}
+.right {float:right}
+.centrer {text-align:center}
+.wrapper {width:100%;overflow:hidden}
+body {background:url(../images/bg_top.) top repeat-x #f9fffd;border:0;font:12px "Century Gothic",Century,sans-serif;color:#676767;line-height:18px}
+.ic, .ic a {border:0;float:right;background:#fff;color:rgb(255, 251, 0);width:50%;line-height:10px;font-size:10px;margin:-220% 0 0 0;overflow:hidden;padding:0}
+.css3{border-radius:8px;-moz-border-radius:8px;-webkit-border-radius:8px;box-shadow:0 0 4px rgba(0, 0, 0, .4);-moz-box-shadow:0 0 4px rgba(0, 0, 0, .4);-webkit-box-shadow:0 0 4px rgba(0, 0, 0, .4);behavior:url(js/PIE.htc);position:relative}
+.main {margin:0 auto;width:960px}
+a {color:#167bc2;text-decoration:underline;outline:none}
+a:hover {text-decoration:none}
+h1 {padding:0 0 22px 0}
+h2 {margin:0 -17px;background:url(../images/h2_bg.gif) top repeat-x;font-size:16px;color:#f9fffd;line-height:34px;letter-spacing:-1px;text-transform:uppercase;overflow:hidden}
+h2 span {display:block;background:url(../images/h2_left.jpg) top left no-repeat}
+h2 span span {padding:5px 28px 18px 48px;background:url(../images/h2_right.gif) top right no-repeat}
+h3 {margin:0 -24px;background:url(../images/h3_bg.gif) top repeat-x;font-size:18px;color:#167bc2;line-height:34px;letter-spacing:-1px;overflow:hidden}
+h3 span {display:block;background:url(../images/h3_left.jpg) 13px top no-repeat}
+h3 span span {padding:5px 44px 18px 65px;background:url(../images/h3_right.gif) top right no-repeat}
+h2 strong, h3 strong {float:right}
+p {padding-bottom:18px}
+/* header */
+header {background:#f9fffd;width:100%;overflow:hidden}
+#icons {float:right;padding:5px 40px 0 0}
+#icons li {float:left;padding-right:10px}
+#icons li a {display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid rgba(84,184,178,.25);border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 2px 6px rgba(35,72,88,.1)}
+#icons img {display:block;width:22px;height:22px;object-fit:contain}
+#icons .social-icon {width:22px;height:22px}
+.facebook-brand-icon {display:inline-flex;align-items:flex-end;justify-content:center;box-sizing:border-box;width:27px;height:27px;padding-top:2px;border-radius:50%;background:#1877f2;color:#fff;font-family:Arial,sans-serif;font-size:23px;font-weight:bold;line-height:1;text-decoration:none}
+#icons .facebook-brand-icon {width:28px;height:28px}
+#banner {position:relative;width:960px;float:none;padding:0;text-align:center;height:220px}
+#logo {position:absolute;left:50%;top:10px;transform:translateX(-50%);display:block;background:url("../images/SINFONDO.webp") center no-repeat;background-size:auto 400px;width:90%;max-width:640px;height:200px;text-indent:-5000px}
+.text {display:none}
+#banner .button {display:none}
+#banner .button span {background:url(../images/button2_left.gif) top left no-repeat}
+#banner .button span span {background:url(../images/button2_right.gif) top right no-repeat}
+#menu {margin-top:2px;background:url(../images/menu_bg.gif) top repeat-x}
+#menu_left {background:url(../images/menu_left.gif) top left no-repeat}
+#menu_right {background:url(../images/menu_right.gif) top right no-repeat;width:100%;overflow:hidden}
+#menu li {float:left;padding-right:2px;background:url(../images/menu_line.gif) right no-repeat;padding-bottom:26px}
+#menu .bg_none {background:none;padding-right:0}
+#menu .bg_none a {width:192px}
+#menu li a {display:block;width:190px;font-size:19px;color:#f9fffd;text-align:center;line-height:48px;padding-bottom:6px;text-decoration:none}
+#menu li:first-child {background-color:#71539c}
+#menu li:first-child a {background-color:#71539c;font-family:inherit}
+#menu li:nth-child(2) {background-color:#4b8c56}
+#menu li:nth-child(2) a {background-color:#4b8c56}
+#menu li:nth-child(3) {background-color:#c94f80}
+#menu li:nth-child(3) a {background-color:#c94f80}
+#menu li:nth-child(4) {background-color:#b45309}
+#menu li:nth-child(4) a {background-color:#b45309}
+#menu li:nth-child(5) {background-color:#287ab5}
+#menu li:nth-child(5) a {background-color:#287ab5}
+/* content */
+#content {width:100%;overflow:hidden;padding-top:4px}
+.pad_left1 {padding-left:20px}
+.pad_left2 {padding-left:70px}
+.marg_right1 {margin-right:10px}
+.marg_right2 { margin-right:25px}
+.pad_bot1 {padding-bottom:6px}
+.pad_bot2 {padding-bottom:18px}
+.marg_bot1 {margin-bottom:33px}
+.button { display:inline-block;background:url(../images/button1_bg.gif) top repeat-x;font-size:14px;color:#f9fffd;text-decoration:none;line-height:24px;text-transform:uppercase}
+.button span {display:block;background:url(../images/button1_left.gif) top left no-repeat}
+.button span span {padding:0 10px;background:url(../images/button1_right.gif) top right no-repeat}
+.button:hover {color:#ecd016}
+.box1 {border:1px solid #e0e5e3;background:url(../images/box1_bot.gif) bottom repeat-x #f9fffd;border-radius:10px;-moz-border-radius:10px;-webkit-border-radius:10px;behavior:url(js/PIE.htc);position:relative;padding:5px 25px}
+.box-blue {border-color:#b9d8ee;background:#e8f3fc}
+.box-yellow {border-color:#f0d978;background:#fff9df}
+.box-green {border-color:#c5dfc9;background:#edf7ef}
+.box-purple {border-color:#d4c8eb;background:#f3effb}
+.box-blue h2, .box-blue h3 {background:#60e2da;color:#fff}
+.box-yellow h2, .box-yellow h3 {background:#e2bf3b;color:#594b16}
+.box-green h2, .box-green h3 {background:#6cc27b;color:#fff}
+.box-purple h2, .box-purple h3 {background:#71539c;color:#fff}
+.box-blue h2 span, .box-blue h3 span,
+.box-yellow h2 span, .box-yellow h3 span,
+.box-green h2 span, .box-green h3 span,
+.box-purple h2 span, .box-purple h3 span {background-image:none}
+.box1 h2, .box1 h3 {position:relative}
+.box1 h2::after, .box1 h3::after {content:"";position:absolute;top:1px;right:6px;width:30px;height:30px;border:1px solid rgba(84,184,178,.3);border-radius:50%;background:#fff url(../images/cerebrito.jpeg) center/contain no-repeat;animation:educational-mascot-bob 2.8s ease-in-out infinite}
+.box1 h2 span span {padding-right:42px}
+.list1 li {line-height:20px}
+.list1 li a {padding-left:9px;background:url(../images/marker_1.gif) 0 5px no-repeat}
+.list2 li {line-height:24px}
+.list2 li a {color:#a0a0a0;padding-left:16px;background:url(../images/marker_2.jpg) 0 3px no-repeat}
+.list3 li {line-height:18px}
+.list3 li a {font-weight:bold;background:url(../images/marker_2.jpg) 0 2px no-repeat;padding-left:16px}
+.line1 {background:url(../images/line_ver1.gif) 315px 0 repeat-y}
+.color1 {color:#000}
+#banner1 {margin-top:11px;display:block;width:257px;height:128px}
+#banner1 img {display:block;width:100%;height:100%;object-fit:contain}
+.min_height {min-height:508px}
+body#page3 .main {width:100%;max-width:960px;box-sizing:border-box}
+body#page3 #banner {width:100%}
+body#page3 #menu li {width:auto;padding-right:0;box-sizing:border-box}
+body#page3 #menu li a, body#page3 #menu .bg_none a {display:inline-block;width:auto;font-size:clamp(12px, 1.9vw, 19px)}
+.gallery-page {clear:both;width:100%;box-sizing:border-box}
+.gallery-page .box1 {padding-bottom:24px}
+.gallery-grid {display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:16px}
+.gallery-card {display:flex;min-width:0;flex-direction:column;gap:9px;padding:8px;border:1px solid #d4c8eb;border-radius:8px;background:#fff;color:#167bc2;text-decoration:none;box-shadow:0 2px 8px rgba(0, 0, 0, .08)}
+.gallery-card img {display:block;width:100%;aspect-ratio:3 / 4;object-fit:cover;border-radius:4px}
+.gallery-caption {font-weight:bold;line-height:1.4;text-align:center}
+.gallery-card:hover {border-color:#71539c;box-shadow:0 4px 12px rgba(113, 83, 156, .2)}
+@media (max-width: 760px) {
+	.gallery-grid {grid-template-columns:repeat(3, minmax(0, 1fr));gap:12px}
+}
+@media (max-width: 560px) {
+	.gallery-grid {grid-template-columns:repeat(2, minmax(0, 1fr));gap:10px}
+	.gallery-page .box1 {padding-left:16px;padding-right:16px}
+}
+@media (max-width: 360px) {
+	.gallery-grid {grid-template-columns:1fr}
+}
+.location-map {display:block;width:100%;height:400px;border:0;border-radius:8px}
+.contact-social-icon {width:24px;height:24px;object-fit:contain;vertical-align:middle;margin-right:5px}
+body#page4 #content.contacts-page-content {display:block;max-width:980px;margin:0 auto;padding:32px 0 0;overflow:visible}
+body#page4 .contacts-hero {max-width:740px;margin:0 auto 25px;text-align:center}
+body#page4 .contacts-eyebrow {margin:0 0 8px;padding:0;color:#4b8c56;font-size:12px;font-weight:bold;letter-spacing:1.4px}
+body#page4 .contacts-hero h2, body#page4 .contacts-enrollment h2 {margin:0 0 12px;background:none;color:#31545e;font-size:clamp(28px,4vw,40px);font-weight:bold;line-height:1.15;letter-spacing:0;text-transform:none;overflow:visible}
+body#page4 .contacts-hero p:last-child {margin:0;color:#536970;font-size:16px;line-height:1.65}
+body#page4 .contacts-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:22px}
+body#page4 .contacts-card {min-width:0;padding:24px;border:1px solid rgba(255,255,255,.82);border-radius:18px;background:rgba(255,255,255,.91);box-shadow:0 10px 26px rgba(35,72,88,.11);backdrop-filter:blur(8px)}
+body#page4 .contacts-card-label {margin:0 0 8px;padding:0;color:#287b83;font-size:11px;font-weight:bold;letter-spacing:1.2px}
+body#page4 .contacts-card h3 {margin:0 0 10px;background:none;color:#31545e;font-size:21px;font-weight:bold;line-height:1.3;letter-spacing:0;overflow:visible}
+body#page4 .contacts-card > p:not(.contacts-card-label):not(.contacts-email) {margin:0 0 16px;padding:0;color:#536970;line-height:1.65}
+body#page4 .contacts-actions {display:flex;flex-wrap:wrap;gap:9px}
+body#page4 .contacts-action {display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border:1px solid transparent;border-radius:24px;font-size:13px;font-weight:bold;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+body#page4 .contacts-action:hover {transform:translateY(-2px);box-shadow:0 5px 13px rgba(35,72,88,.16)}
+body#page4 .contacts-action-primary {background:#287b83;color:#fff}
+body#page4 .contacts-action-primary:hover {background:#236c73;color:#fff}
+body#page4 .contacts-action-secondary {border-color:rgba(40,123,131,.28);background:#eff8f6;color:#287b83}
+body#page4 .contacts-email {margin:13px 0 0;padding:0;color:#577782;font-size:12px;overflow-wrap:anywhere}
+body#page4 .contacts-social-list {display:grid;gap:9px;margin:0;padding:0;list-style:none}
+body#page4 .contacts-social-list a {display:flex;align-items:center;gap:10px;min-height:42px;padding:7px 10px;border:1px solid rgba(84,184,178,.2);border-radius:10px;background:rgba(239,248,246,.72);color:#31545e;font-size:13px;font-weight:bold;text-decoration:none}
+body#page4 .contacts-social-list a:hover {background:#eff8f6}
+body#page4 .contacts-social-list img {width:27px;height:27px;object-fit:contain}
+body#page4 .contacts-social-list .facebook-brand-icon {flex:0 0 27px}
+body#page4 .contacts-social-list span {margin-left:auto;color:#6b8085;font-size:11px;font-weight:normal;text-align:right}
+body#page4 .contacts-enrollment {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(240px,.9fr);align-items:center;gap:24px;padding:clamp(20px,4vw,34px);border:1px solid rgba(255,255,255,.85);border-radius:20px;background:linear-gradient(120deg,rgba(255,255,255,.96),rgba(243,239,251,.94));box-shadow:0 12px 30px rgba(35,72,88,.13)}
+body#page4 .contacts-enrollment h2 {font-size:clamp(25px,3.5vw,34px)}
+body#page4 .contacts-enrollment-copy > p:not(.contacts-eyebrow) {margin:0 0 18px;padding:0;color:#536970;font-size:14px;line-height:1.7}
+body#page4 .contacts-enrollment-image {position:relative;overflow:hidden;border:1px solid rgba(113,83,156,.16);border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(35,72,88,.11)}
+body#page4 .contacts-enrollment-image img {display:block;width:100%;max-height:300px;object-fit:contain}
+body#page4 .contacts-enrollment-image p {position:absolute;right:10px;bottom:10px;margin:0;padding:6px 11px;border:1px solid rgba(255,255,255,.8);border-radius:20px;background:rgba(255,255,255,.94);color:#31545e;font-size:11px;font-weight:bold}
+body#page4 .contacts-action:focus-visible, body#page4 .contacts-social-list a:focus-visible {outline:3px solid #263f49;outline-offset:3px}
+.announcement-poster {position:relative;margin:8px auto 16px}
+.announcement-image {display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(35,72,88,.16)}
+.announcement-location {position:absolute;bottom:12px;left:50%;transform:translateX(-50%);margin:0;padding:7px 14px;border:1px solid rgba(255,255,255,.8);border-radius:20px;background:rgba(255,255,255,.94);box-shadow:0 3px 10px rgba(32,56,70,.2);color:#31545e;font-size:12px;font-weight:bold;white-space:nowrap}
+/* Home page refresh */
+body {background:url(../images/bg_top.gif) top repeat-x #f9fffd}
+body[id] {min-height:100vh;background:linear-gradient(rgba(255,255,255,.36),rgba(255,255,255,.52)),url("../images/Gemini_Generated_Image_nl8whtnl8whtnl8w.jpg") center/cover fixed no-repeat}
+body[id] .main {width:calc(100% - 40px);max-width:1120px}
+body[id] header {overflow:visible;background:transparent}
+body[id] #banner {width:100%;height:365px}
+body[id] #logo {top:0;width:min(100%,760px);height:350px;background-size:min(94vw,560px) auto}
+body[id] .text {display:none}
+body[id] #menu {margin-top:0;padding:5px 8px;border:1px solid rgba(255,255,255,.65);border-radius:18px;background:rgba(255,255,255,.78);box-shadow:0 8px 24px rgba(27,65,84,.12);backdrop-filter:blur(10px)}
+body[id] #menu_left, body[id] #menu_right {background:none}
+body[id] #menu_right {overflow:visible}
+body[id] #menu nav ul {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
+body[id] #menu li, body[id] #menu .bg_none {float:none;width:auto;padding:5px 4px;background:none}
+body[id] #menu li a, body[id] #menu .bg_none a {display:block;width:auto;padding:10px 18px;border:1px solid rgba(255,255,255,.62);border-radius:999px;box-shadow:0 4px 10px rgba(31,59,68,.15),inset 0 1px rgba(255,255,255,.25);color:#fff;font-size:14px;font-weight:bold;letter-spacing:.25px;line-height:24px;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+body[id] #menu li:first-child a {background-color:#71539c}
+body[id] #menu li:nth-child(2) a {background-color:#4b8c56}
+body[id] #menu li:nth-child(3) a {background-color:#c94f80}
+body[id] #menu li:nth-child(4) a {background-color:#b45309}
+body[id] #menu li:nth-child(5) a {background-color:#287ab5}
+body[id] #menu li:nth-child(6) a {background-color:#287b83}
+body[id] #menu li a:hover {transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 7px 14px rgba(31,59,68,.2),inset 0 1px rgba(255,255,255,.3)}
+body[id] #menu li a:active {transform:translateY(0);box-shadow:0 2px 6px rgba(31,59,68,.16)}
+body[id] #menu li a:focus-visible {outline:3px solid #263f49;outline-offset:3px}
+body[id] a:focus-visible {outline:3px solid #287b83;outline-offset:3px}
+body[id] #content {display:flex;align-items:stretch;gap:22px;padding-top:24px;overflow:visible}
+body[id] .col1 {float:none;width:calc(68% - 11px);min-width:0}
+body[id] .col2 {float:none;width:calc(32% - 11px);min-width:0;padding-left:0}
+body[id] .box1 {height:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.88);box-shadow:0 12px 32px rgba(35,72,88,.13);backdrop-filter:blur(8px)}
+body[id] .box-blue {background:rgba(239,250,249,.9)}
+body[id] .box-yellow {background:rgba(255,249,223,.94)}
+body[id] .box-blue h3, body[id] .box-yellow h2 {margin:0 -25px 18px;padding:4px 20px;border-radius:9px 9px 0 0;background:linear-gradient(100deg,#54b8b2,#81d3c3);color:#fff;font-size:18px;letter-spacing:.2px}
+body[id] .box-yellow h2 {background:linear-gradient(100deg,#e2bf3b,#f4dc79);color:#594b16}
+body[id] .box-blue h3 span, body[id] .box-yellow h2 span {background:none}
+body[id] .box-blue h3 span span, body[id] .box-yellow h2 span span {padding:0 40px 0 8px}
+body[id] .box1 h2::after, body[id] .box1 h3::after {top:5px;right:12px}
+body[id] .box1 p {line-height:1.7}
+body[id] .box1 .color1 {color:#b34872}
+body#page2 .about-purpose {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+body#page2 .about-purpose-card {padding:12px 14px;border:1px solid rgba(84,184,178,.28);border-radius:12px;background:rgba(255,255,255,.62)}
+body#page2 .about-purpose-card h4 {margin-bottom:5px;color:#287b83;font-size:14px;font-weight:bold;letter-spacing:.5px}
+body#page2 .about-purpose-card p {margin:0;padding:0;line-height:1.55}
+body#page2 .about-icon {width:46px;height:46px;box-sizing:border-box;margin:3px 12px 0 0;overflow:hidden;border:2px solid rgba(84,184,178,.45);border-radius:50%;background:#fff;box-shadow:0 2px 7px rgba(35,72,88,.12)}
+body#page2 .about-icon .about-mascot {display:block;width:100%;height:100%;border-radius:50%;background-image:url("../images/Mascotas educativas para aprender juntos.png");background-size:300% 200%;background-repeat:no-repeat;animation:educational-mascot-bob 2.8s ease-in-out infinite}
+body#page2 .about-mascot-girl {background-position:0 0}
+body#page2 .about-mascot-explorer {background-position:50% 0}
+body#page2 .about-mascot-pencil {background-position:100% 0}
+body#page2 .whatsapp-qr-card {height:auto;margin:0 0 16px;text-align:center}
+body#page2 .col2 .box-purple {height:auto}
+body#page2 .whatsapp-qr-card h2 {margin:0 0 10px;padding:8px;border-radius:8px;background:#e8f4f1;color:#287b83;font-size:16px;letter-spacing:0;line-height:1.4}
+body#page2 .whatsapp-qr-card h2::after {display:none}
+body#page2 .whatsapp-qr-card > a {display:inline-block;padding:8px;border-radius:12px;background:#fff}
+body#page2 .whatsapp-qr {display:block;width:180px;height:180px}
+body#page2 .whatsapp-qr-card p {margin:10px 0 0;padding:0;border:0}
+body#page2 #content.home-content {flex-wrap:wrap}
+body#page2 .home-learning-hero {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr);align-items:center;gap:20px;flex:0 0 100%;box-sizing:border-box;overflow:hidden;padding:clamp(22px,4vw,40px);border:1px solid rgba(255,255,255,.82);border-radius:24px;background:linear-gradient(115deg,rgba(255,255,255,.94),rgba(232,246,242,.92));box-shadow:0 12px 30px rgba(35,72,88,.13)}
+body#page2 .home-learning-kicker {display:inline-block;margin:0 0 12px;padding:7px 12px;border-radius:18px;background:#e4f3e8;color:#356f42;font-size:14px;font-weight:bold;letter-spacing:1.2px}
+body#page2 .home-learning-hero h2 {max-width:16ch;margin:0 0 16px;background:none;color:#244b55;font-size:clamp(34px,4.8vw,52px);font-weight:bold;line-height:1.08;letter-spacing:-.4px;text-transform:none;overflow:visible}
+body#page2 .home-learning-copy > p:not(.home-learning-kicker) {max-width:54ch;margin:0 0 22px;padding:0;color:#3f5961;font-size:18px;line-height:1.7}
+body#page2 .home-learning-link {display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 21px;border-radius:26px;background:linear-gradient(100deg,#397d45,#206d75);box-shadow:0 5px 14px rgba(35,100,92,.24);color:#fff;font-size:16px;font-weight:bold;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+body#page2 .home-learning-link:hover {transform:translateY(-2px);box-shadow:0 8px 18px rgba(35,100,92,.26)}
+body#page2 .home-learning-mascot {aspect-ratio:1;border:1px solid rgba(84,184,178,.2);border-radius:22px;background-image:url("../images/Mascotas educativas para aprender juntos.png");background-position:0 0;background-size:300% 200%;background-repeat:no-repeat;box-shadow:0 8px 20px rgba(35,72,88,.12)}
+body#page2 .home-learning-art {display:block;width:min(100%,380px);height:auto;justify-self:center;animation:hero-float 2.8s ease-in-out infinite}
+@keyframes hero-float {0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+.mascot-widget {position:fixed;right:clamp(14px,3vw,34px);bottom:20px;z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:11px}
+.mascot-panel {position:relative;width:min(320px,calc(100vw - 32px));box-sizing:border-box;padding:23px 18px 17px;border:1px solid rgba(84,184,178,.3);border-radius:20px;background:rgba(255,255,255,.97);box-shadow:0 12px 34px rgba(35,72,88,.2);animation:mascot-arrive .35s ease-out}
+.mascot-panel[hidden] {display:none}
+.mascot-close {position:absolute;top:8px;right:10px;width:28px;height:28px;border:0;border-radius:50%;background:#eff8f6;color:#536970;font-size:20px;line-height:1;cursor:pointer}
+.mascot-intro {display:block}
+.mascot-intro h2 {margin:0 26px 5px 0;background:none;color:#287b83;font-size:16px;font-weight:bold;line-height:1.3;letter-spacing:0;text-transform:none}
+.mascot-intro p {margin:0;padding:0;color:#536970;font-size:13px;line-height:1.55}
+.mascot-choices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:13px 0 0}
+.mascot-choice {min-width:0;padding:5px;border:1px solid rgba(84,184,178,.2);border-radius:12px;background:#fff;color:#31545e;font:inherit;font-size:10px;font-weight:bold;line-height:1.25;cursor:pointer}
+.mascot-choice:hover, .mascot-choice[aria-pressed="true"] {border-color:#287b83;background:#eff8f6;box-shadow:0 3px 9px rgba(35,72,88,.12)}
+.mascot-choice-art {display:block;width:100%;aspect-ratio:1;margin-bottom:4px;border-radius:8px;background-image:url("../images/Mascotas educativas para aprender juntos.png");background-repeat:no-repeat;background-size:300% 200%}
+.mascot-girl {background-position:0 0}
+.mascot-explorer {background-position:50% 0}
+.mascot-pencil {background-position:100% 0}
+.mascot-actions {display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.mascot-actions button {min-height:36px;padding:7px 12px;border:1px solid rgba(40,123,131,.26);border-radius:20px;background:#eff8f6;color:#287b83;font:inherit;font-size:12px;font-weight:bold;cursor:pointer}
+.mascot-actions button:first-child {border-color:#287b83;background:#287b83;color:#fff}
+.mascot-actions button:hover {filter:brightness(.96)}
+.mascot-actions button:focus-visible, .mascot-launcher:focus-visible, .mascot-close:focus-visible {outline:3px solid #263f49;outline-offset:3px}
+.mascot-launcher {display:grid;place-items:center;width:76px;height:76px;padding:5px;border:3px solid #fff;border-radius:18px;background:#e8f4f1;box-shadow:0 7px 20px rgba(35,72,88,.2);cursor:pointer;animation:mascot-bob 2.4s ease-in-out infinite}
+.mascot-launcher-art {display:block;width:100%;height:100%;border-radius:12px;background-image:url("../images/Mascotas educativas para aprender juntos.png");background-size:300% 200%;background-repeat:no-repeat}
+@keyframes mascot-bob {0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes educational-mascot-bob {0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes mascot-arrive {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.mascot-widget button {touch-action:manipulation}
+body[id] .list1 li {padding:5px 0;line-height:1.5}
+body[id] .list1 li a {background-position:0 9px;color:#347e84}
+body[id] .line1 {margin-bottom:0;background:none}
+body#page1 .program-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+body#page1 .program-list li {padding:0;line-height:1.4}
+body#page1 .program-list li a {display:block;padding:12px 14px 12px 30px;border:1px solid rgba(84,184,178,.3);border-radius:12px;background-color:rgba(255,255,255,.72);background-position:12px center;color:#347e84;font-weight:bold;text-decoration:none;transition:background-color .2s ease,transform .2s ease,box-shadow .2s ease}
+body#page1 .program-list li a:hover {transform:translateY(-2px);background-color:#fff;box-shadow:0 6px 14px rgba(35,72,88,.12)}
+body[id] #content.program-content {display:block}
+body[id] .program-showcase {display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(20px,4vw,40px);padding:clamp(18px,4vw,38px);border:1px solid rgba(255,255,255,.75);border-radius:24px;background:rgba(255,255,255,.9);box-shadow:0 12px 32px rgba(35,72,88,.15);backdrop-filter:blur(8px)}
+body[id] .program-visual {overflow:hidden;border:1px solid rgba(84,184,178,.24);border-radius:18px;background:#eef7f5;box-shadow:0 8px 20px rgba(35,72,88,.12)}
+body[id] .program-visual img {display:block;width:100%;height:390px;object-fit:cover}
+body[id] .program-visual .program-poster {height:390px;object-fit:contain}
+body[id] .program-caption {margin:0;padding:10px 14px;color:#577782;font-size:12px;text-align:center}
+body[id] .program-eyebrow {padding:0 0 7px;color:#4b8c56;font-size:12px;font-weight:bold;letter-spacing:1.2px;text-transform:uppercase}
+body[id] .program-title {margin:0 0 14px;background:none;color:#31545e;font-size:clamp(26px,4vw,38px);font-weight:bold;line-height:1.15;letter-spacing:0;text-transform:none;overflow:visible}
+body[id] .program-intro {padding-bottom:18px;color:#536970;font-size:16px;line-height:1.7}
+body[id] .program-subtitle {margin:0 0 10px;background:none;color:#287b83;font-size:16px;font-weight:bold;line-height:1.4;letter-spacing:0;text-transform:none;overflow:visible}
+body[id] .program-topics {margin:0 0 22px;padding:0;list-style:none}
+body[id] .program-topics li {position:relative;padding:7px 0 7px 22px;color:#536970;line-height:1.55}
+body[id] .program-topics li::before {position:absolute;left:2px;color:#d878a0;content:"•";font-size:20px;line-height:1}
+body[id] .program-actions {display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+body[id] .program-download {display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:24px;background:linear-gradient(100deg,#4b8c56,#287b83);box-shadow:0 5px 14px rgba(35,100,92,.2);color:#fff;font-size:14px;font-weight:bold;text-align:center;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+body[id] .program-download:hover {transform:translateY(-2px);box-shadow:0 8px 18px rgba(35,100,92,.26)}
+body[id] .program-back {color:#287b83;font-size:14px;font-weight:bold;text-decoration:none}
+body[id] .program-back:hover {text-decoration:underline}
+body[id] .program-note {margin:15px 0 0;padding:10px 12px;border-left:3px solid #e6b35a;border-radius:0 8px 8px 0;background:rgba(255,248,229,.75);color:#6b6251;font-size:12px;line-height:1.5}
+body[id] .curriculum-download {display:inline-block;margin-top:8px;color:#287b83;font-size:12px;font-weight:bold;text-decoration:underline}
+body[id] .curriculum-download:hover {color:#b34872}
+body[id] .col2 .box1 p {padding:12px 0;border-bottom:1px solid rgba(214,157,179,.28)}
+body[id] .col2 .button {margin-top:10px}
+body[id] #banner1 {width:100%;height:150px;margin:18px auto 0}
+body#page2 #banner1 {width:100%;max-width:220px;height:118px;margin:8px auto 16px;padding:8px;box-sizing:border-box;border:1px solid rgba(255,255,255,.8);border-radius:14px;background:rgba(255,255,255,.82);box-shadow:0 6px 16px rgba(35,72,88,.1)}
+body#page5 #banner1 {width:100%;max-width:220px;height:110px;margin:0 auto 14px;padding:8px;box-sizing:border-box;border:1px solid rgba(255,255,255,.8);border-radius:14px;background:rgba(255,255,255,.82);box-shadow:0 6px 16px rgba(35,72,88,.1)}
+body[id] footer {margin-top:24px;padding:20px 12px;border-top:1px solid rgba(72,119,128,.18);color:#45646c}
+body[id] footer a {color:#287b83}
+body[id] .faq-content {display:block;max-width:980px;margin:0 auto}
+body[id] .faq-heading {margin:4px auto 24px;text-align:center}
+body#faq .faq-heading {display:grid;grid-template-columns:minmax(0,1fr) 190px;align-items:center;gap:22px}
+body#faq .faq-heading-illustration {width:190px;height:190px;border:1px solid rgba(84,184,178,.24);border-radius:24px;background-color:rgba(255,255,255,.82);background-image:url("../images/Mascotas educativas para aprender juntos.png");background-position:50% 0;background-size:300% 200%;background-repeat:no-repeat;box-shadow:0 8px 20px rgba(35,72,88,.12);animation:faq-mascot-float 3s ease-in-out infinite}
+@keyframes faq-mascot-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+body[id] .faq-heading h2, body[id] .faq-contact h2 {margin:0 0 10px;background:none;color:#31545e;font-size:clamp(26px,4vw,36px);font-weight:bold;line-height:1.2;letter-spacing:0;text-transform:none;overflow:visible}
+body[id] .faq-heading h2 span, body[id] .faq-contact h2 span {background:none}
+body[id] .faq-heading h2 span span, body[id] .faq-contact h2 span span {padding:0}
+body[id] .faq-heading p, body[id] .faq-contact p {margin:0;color:#536970;font-size:15px;line-height:1.7}
+body[id] .faq-heading .faq-eyebrow {margin:0 0 7px;color:#4b8c56;font-size:12px;font-weight:bold;letter-spacing:1.4px;text-transform:uppercase}
+body[id] .faq-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+body[id] .faq-item {align-self:start;padding:17px 19px;border:1px solid rgba(84,184,178,.28);border-radius:14px;background:rgba(255,255,255,.88);box-shadow:0 8px 22px rgba(35,72,88,.09);color:#536970}
+body[id] .faq-item summary {display:list-item;position:relative;padding-right:24px;color:#31545e;font-size:15px;font-weight:bold;line-height:1.5;cursor:pointer}
+body[id] .faq-item summary::marker {color:#287b83}
+body[id] .faq-item[open] summary {margin-bottom:10px;color:#287b83}
+body[id] .faq-item p {margin:0;padding:0 0 10px;line-height:1.65}
+body[id] .faq-item p:last-child {padding-bottom:0}
+body[id] .faq-item a {color:#287b83;font-weight:bold}
+body[id] .faq-actions {display:flex;flex-wrap:wrap;gap:9px;padding-top:3px}
+body[id] .faq-action {display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 15px;border:1px solid transparent;border-radius:22px;font-size:13px;font-weight:bold;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+body[id] .faq-action:hover {transform:translateY(-2px);box-shadow:0 5px 13px rgba(35,72,88,.16)}
+body[id] .faq-action-primary {background:#287b83;color:#fff}
+body[id] .faq-action-primary:hover {background:#236c73;color:#fff}
+body[id] .faq-action-secondary {border-color:rgba(40,123,131,.32);background:#eff8f6;color:#287b83}
+body[id] .faq-contact {margin:22px auto 0;padding:23px;border:1px solid rgba(255,255,255,.8);border-radius:18px;background:rgba(255,255,255,.76);box-shadow:0 8px 22px rgba(35,72,88,.09);text-align:center}
+body[id] .faq-contact .faq-action {margin-top:14px}
+@media (max-width: 760px) {
+	body[id] .faq-grid {grid-template-columns:1fr}
+	body[id] .faq-content {max-width:620px}
+	body#faq .faq-heading {grid-template-columns:1fr;gap:16px}
+	body#faq .faq-heading-illustration {width:160px;height:160px;justify-self:center}
+}
+@media (max-width: 760px) {
+	body[id] .main {width:calc(100% - 24px)}
+	body[id] #banner {height:320px}
+	body[id] #logo {width:min(94%,540px);height:310px;background-size:min(92vw,480px) auto}
+	body[id] #content {flex-direction:column}
+	body[id] .col1, body[id] .col2 {width:100%}
+	body[id] .col2 {padding-left:0}
+	body[id] #banner1 {max-width:300px}
+	body#page2 .home-learning-hero {grid-template-columns:1fr;flex:0 0 auto}
+	body#page2 .home-learning-art {width:min(100%,300px)}
+	body#page2 .about-purpose {grid-template-columns:1fr}
+	body#page1 .program-list {grid-template-columns:1fr}
+	body[id] .program-showcase {grid-template-columns:1fr}
+	body[id] .program-visual img, body[id] .program-visual .program-poster {height:min(78vw,390px)}
+}
+@media (max-width: 480px) {
+	body[id] #banner {height:255px}
+	body[id] #logo {width:min(96%,420px);height:245px;background-size:min(94vw,360px) auto}
+	body[id] #menu li a, body[id] #menu .bg_none a {padding:8px 12px;font-size:12px}
+	body[id] .box1 {padding-right:18px;padding-left:18px}
+	body[id] .box-blue h3, body[id] .box-yellow h2 {margin-right:-18px;margin-left:-18px}
+}
+@media (max-width: 480px) {
+	.mascot-widget {right:12px;bottom:12px}
+	.mascot-launcher {width:66px;height:66px}
+	.mascot-panel {padding:21px 14px 14px}
+	.mascot-actions {margin-left:0}
+}
+@media (prefers-reduced-motion: reduce) {
+	body#page2 .home-learning-art, body#faq .faq-heading-illustration, .mascot-panel, .mascot-launcher, .box1 h2::after, .box1 h3::after, body#page2 .about-icon .about-mascot {animation:none}
+	body#page2 .home-learning-link {transition:none}
+}
+@media (max-width: 760px) {
+	body#page4 #content.contacts-page-content {padding-top:24px}
+	body#page4 .contacts-grid {grid-template-columns:1fr}
+	body#page4 .contacts-enrollment {grid-template-columns:1fr}
+	body#page4 .contacts-enrollment-image {max-width:440px;margin:0 auto;width:100%}
+}
+/* footer */
+footer {color:#676767;text-align:center;padding:35px 0 36px 0}
+footer a {color:#d9e21c}
